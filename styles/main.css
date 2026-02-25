@@ -170,12 +170,15 @@ h2 {
     justify-content: center; 
     gap: 20px; 
     flex-wrap: wrap; 
+    
+    align-items: center;
 }
 
 .card-adresse {
     flex: 1; 
     max-width: 300px; 
     text-align: left; 
+    
    }
 .card-adresse img {
     width: 100%; 
