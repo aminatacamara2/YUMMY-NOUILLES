@@ -1,0 +1,31 @@
+@media (max-width: 768px) {
+.appbar{
+    display: flex;
+    flex-direction: row;
+    padding: 1rem 0 1rem 3rem;
+}
+}
+
+
+.appbar_icon{
+    width:4.5rem;
+    height: 4.5rem;
+}
+.appbar_nav{
+    display: flex;
+    align-items: center;
+}
+.appbar__navItem {
+    font-family: var(--title-font);
+    font-style: normal;
+    font-weight: var(--title-font-weight);
+    font-size: var(--title-font-size);
+    line-height: var(--title-line-height);
+    margin-right: 1rem;
+}
+.appbar__navItem:hover,
+.appbar__navItem.active {
+  text-decoration: underline var(--red-highlight);
+  text-underline-offset: 0.25rem;
+  text-decoration-thickness: 0.188rem;
+}
